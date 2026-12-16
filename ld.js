@@ -139,7 +139,7 @@
 		s += '<path id="route" d="" fill="none" stroke="#2A211D" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>';
 		HOODS.forEach(function (h, i) { s += '<g class="hood" data-i="' + i + '" tabindex="-1"><circle cx="' + h[2] + '" cy="' + h[3] + '" r="6" fill="#fff" stroke="#2A211D" stroke-width="2.5"/><text x="' + (h[2] + 10) + '" y="' + (h[3] + 4) + '" font-family="Inter,sans-serif" font-size="12.5" fill="#2A211D" stroke="#F4EADB" stroke-width="3" paint-order="stroke"' + (h[2] > 380 ? ' text-anchor="end" dx="-20"' : '') + '>' + esc(h[0]) + '</text></g>'; });
 		s += '<g transform="translate(' + (SHOP[0] - 16) + ' ' + (SHOP[1] - 40) + ')"><g class="pin"><path d="M16 0C7 0 0 7 0 16c0 12 16 26 16 26s16-14 16-26C32 7 25 0 16 0Z" fill="#E45D50"/><circle cx="16" cy="16" r="6" fill="#fff"/></g></g>' +
-			'<text x="' + (SHOP[0] + 20) + '" y="' + (SHOP[1] + 8) + '" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#E45D50" text-anchor="start" stroke="#F4EADB" stroke-width="4" paint-order="stroke">LiDelicioso</text>' +
+			'<text x="' + (SHOP[0] + 20) + '" y="' + (SHOP[1] + 8) + '" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#B83D32" text-anchor="start" stroke="#F4EADB" stroke-width="4" paint-order="stroke">LiDelicioso</text>' +
 			'<g id="rider" opacity="0"><circle r="11" fill="#2A211D"/><circle r="5" fill="#E45D50"/></g>' +
 			'<text x="470" y="470" font-family="Georgia,serif" font-style="italic" font-size="22" fill="#fff" text-anchor="middle">Mediterráneo</text>';
 		return s;

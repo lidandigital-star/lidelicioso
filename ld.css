@@ -114,7 +114,8 @@ p { margin: 0; }
 .ov-c img { border-radius: 12px; aspect-ratio: 1; object-fit: cover; }
 .ov-c b { font-size: 14.5px; font-weight: 600; line-height: 1.3; }
 .ov-c small { font-size: 12.5px; color: var(--mu); }
-li.done .ov-c { opacity: .62; }
+li.done .ov-c img { opacity: .55; filter: saturate(.6); }
+li.done .ov-c b { color: var(--mu); }
 li.now .ov-t { background: var(--red-b); color: #fff; border-color: var(--red-b); }
 li.now .ov-c { background: var(--blush); border-color: var(--red); opacity: 1; }
 li.now .ov-c::after { content: "Out now · tap to add"; font-size: 12px; font-weight: 600; color: var(--red-d); }
